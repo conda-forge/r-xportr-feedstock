@@ -3,7 +3,7 @@
 
 package:
   name: r-xportr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2296ee173eafdad51d37c7773c66cbe53989782838eb988fab77eae9ea55339d
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
